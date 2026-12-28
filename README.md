@@ -23,12 +23,14 @@ Most are deliberately easy. The basics are what break in production.
 | Lesson | Topic | Level |
 | --- | --- | --- |
 | [The LEFT JOIN that quietly drops customers](sql/s01-left-join-keeps-everyone) | LEFT JOIN: filter in ON vs WHERE | easy |
+| [The spending filter that loses good customers](sql/s02-where-vs-having) | WHERE vs HAVING | easy |
 
 ### Python
 
 | Lesson | Topic | Level |
 | --- | --- | --- |
 | [Keep the latest record per key](python/p01-latest-record-per-key) | Keep the latest record per key | easy |
+| [Merge overlapping time ranges](python/p13-merge-intervals) | Merge overlapping time ranges | medium |
 
 <!-- lessons:end -->
 
@@ -41,11 +43,15 @@ pytest
 
 SQL runs on [DuckDB](https://duckdb.org), so there is nothing to set up and no cloud bill. Every SQL lesson is checked against an expected result, and every Python file has tests.
 
-## How this repo is made
+## One engineer, one early-rising robot
 
-I set up a scheduled AI agent that drafts each lesson and runs its tests in a private workspace. I read every one before it is published here. **My take** sections are in my own words.
+Every morning an AI agent I set up gets to work. It takes the next topic from my list, drafts a lesson, then tries to break its own code.
 
-All data here is made up.
+After that it's my turn. I treat it like an eager new teammate: read the work, question it, and decide what ships. Nothing goes live here without my yes.
+
+When you see **My take** on a lesson, those words are mine.
+
+All the data is made up, including the coffee shop.
 
 ## Author
 
