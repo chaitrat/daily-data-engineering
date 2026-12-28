@@ -47,9 +47,7 @@ SQL runs on [DuckDB](https://duckdb.org), so there is nothing to set up and no c
 
 Every morning an AI agent I set up gets to work. It takes the next topic from my list, drafts a lesson, then tries to break its own code.
 
-After that it's my turn. I treat it like an eager new teammate: read the work, question it, and decide what ships. Nothing goes live here without my yes.
-
-When you see **My take** on a lesson, those words are mine.
+After that it's my turn. I treat it like an eager new teammate: read the work, question it, and decide what ships. Nothing goes live here without a review.
 
 All the data is made up, including the coffee shop.
 
