@@ -24,12 +24,14 @@ Most are deliberately easy. The basics are what break in production.
 | --- | --- | --- |
 | [The LEFT JOIN that quietly drops customers](sql/s01-left-join-keeps-everyone) | LEFT JOIN: filter in ON vs WHERE | easy |
 | [The spending filter that loses good customers](sql/s02-where-vs-having) | WHERE vs HAVING | easy |
+| [Three ways to count, three different answers](sql/s03-count-star-vs-count-column) | COUNT(*) vs COUNT(column) vs COUNT(DISTINCT) | easy |
 
 ### Python
 
 | Lesson | Topic | Level |
 | --- | --- | --- |
 | [Keep the latest record per key](python/p01-latest-record-per-key) | Keep the latest record per key | easy |
+| [Build a LEFT JOIN by hand](python/p03-hash-join-from-scratch) | Build a LEFT JOIN by hand with dictionaries | medium |
 | [Merge overlapping time ranges](python/p13-merge-intervals) | Merge overlapping time ranges | medium |
 
 <!-- lessons:end -->
